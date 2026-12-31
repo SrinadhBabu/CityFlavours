@@ -1,0 +1,2 @@
+export TMPDIR=$PWD
+sdk/dotnet sdk/sdk/*/Roslyn/bincore/csc.dll -nologo -target:library -out:CityFlavours.dll $(printf -- '-r:%s ' sdk/packs/NETStandard.Library.Ref/*/ref/netstandard2.1/*.dll refs/{Game,Colossal.*,Unity.Entities,Unity.Collections,Unity.Mathematics,UnityEngine.CoreModule,UnityEngine.IMGUIModule,UnityEngine.TextRenderingModule,UnityEngine.InputLegacyModule}.dll) {Market,Mod}.cs

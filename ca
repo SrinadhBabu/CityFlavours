@@ -1,0 +1,1 @@
+sdk/dotnet sdk/sdk/*/Roslyn/bincore/csc.dll -nologo -out:audit.dll -r:Colossal.Mono.Cecil.dll $(printf -- "-r:%s " sdk/packs/Microsoft.NETCore.App.Ref/*/ref/net8.0/*.dll) audit.cs

@@ -1,0 +1,4 @@
+set -e
+export TMPDIR=$PWD
+sdk/dotnet sdk/sdk/*/Roslyn/bincore/csc.dll -nologo -out:checks.dll $(printf -- '-r:%s ' sdk/packs/Microsoft.NETCore.App.Ref/*/ref/net8.0/*.dll) {Checks,Market}.cs
+sdk/dotnet exec --runtimeconfig $(echo sdk/sdk/*/Roslyn/bincore/csc.runtimeconfig.json) checks.dll

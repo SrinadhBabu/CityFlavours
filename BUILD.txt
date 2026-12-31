@@ -1,0 +1,6 @@
+The csproj is for the independent .NET 8 economy tests only.
+To compile the mod with bash, put the .NET 8 SDK in sdk and game Managed
+DLLs in refs beside the build script. Run bash build. Run bash test for
+offline checks. Game libraries are not distributed.
+
+For reference checks place Colossal.Mono.Cecil.dll next to ca and run bash ca then bash aud.

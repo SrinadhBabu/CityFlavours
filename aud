@@ -1,0 +1,1 @@
+sdk/dotnet exec --runtimeconfig $(echo sdk/sdk/*/Roslyn/bincore/csc.runtimeconfig.json) audit.dll "$@"
